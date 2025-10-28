@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "tribal"
+name = "iflow-mcp_tribal"
 version = "0.1.0"
 description = "Tribal - Knowledge tracking tools for Claude and other LLMs"
 authors = [{ name = "Troy Molander", email = "troy@agentience.ai" }]
@@ -54,9 +54,6 @@ packages = ["src/mcp_server_tribal", "src/examples"]
 
 [tool.uv]
 managed = true
-
-[tool.uv.sources]
-tribal = { workspace = true }
 
 [tool.mypy]
 python_version = "3.12"
